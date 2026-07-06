@@ -1,0 +1,14 @@
+12
+casa;perro;gato;sudoku;hanoi;codigo;algoritmo;lista;pila;grafo
+c;a;s;a;x;m;z;l;q;b;y;h
+p;e;r;r;o;t;k;i;d;f;g;a
+g;a;t;o;m;n;q;s;w;e;r;n
+s;u;d;o;k;u;p;t;y;a;b;o
+a;b;c;d;e;f;g;a;h;j;k;i
+c;o;d;i;g;o;l;m;n;p;q;r
+q;w;e;r;t;y;u;i;o;p;a;s
+a;l;g;o;r;i;t;m;o;x;y;z
+n;p;i;l;a;b;c;d;e;f;g;h
+z;x;c;v;b;n;m;q;w;e;r;t
+l;k;j;h;g;f;d;s;a;p;o;i
+m;n;b;v;c;x;z;g;r;a;f;o

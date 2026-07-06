@@ -1,0 +1,13 @@
+===== COMPROBACION SOPA DE LETRAS =====
+Archivo de entrada: sopa_comprobar.txt
+Formato: palabra;estado;fila;columna;direccion
+
+papa;CORRECTA;1;1;E
+pollo;CORRECTA;1;1;SE
+
+Resumen:
+Total revisadas: 2
+Correctas: 2
+Incorrectas: 0
+
+Resultado final: la sopa fue comprobada correctamente.

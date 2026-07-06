@@ -1,0 +1,11 @@
+===== SOLUCION TORRES DE HANOI =====
+Archivo de entrada: hanoi_estado.txt
+Cantidad de discos: 4
+
+Pasos para llevar todos los discos a la Torre C:
+1) Mover disco 1 de A a B
+2) Mover disco 2 de A a C
+3) Mover disco 1 de B a C
+
+Resultado: puzzle resuelto correctamente.
+Cantidad de movimientos realizados: 3
